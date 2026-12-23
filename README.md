@@ -1,3 +1,5 @@
+Currently, the plugin uses the 'flatten layer' mechanic in Krita. It's costly and also yields an inconsistent result (not due to the plugin, but due to Krita's mechanic itself). It needs a fundamental overhaul. (WIP)
+
 # Filter Presets for Krita
 
 A Krita plugin that lets you build, save, and apply presets made of ordered filter stacks. Pick filters from Krita's filter catalog, adjust their parameters in Krita's native dialogs, save the stack as a named preset, and re-apply it to any paint layer in one action.
